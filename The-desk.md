@@ -17,7 +17,7 @@ A tour of the main window. Labels are the English ones from the interface.
 | **Fullscreen** | Opens the output, or the picture you pick with its small arrow, as a full-screen window. See [[Outputs]] |
 | **Pause inputs** | Pauses every input with a timeline (files, lists, DVDs...) that is playing. Press it again and only what was playing starts again |
 | **Simple** / **Advanced** | Hides or shows the input buttons and the mixer |
-| **Settings** | The Settings window. See [[Settings and languages|Settings-and-languages]] |
+| **Settings** | The Settings window. See [Settings and languages](Settings-and-languages) |
 | **?** | The list of keyboard shortcuts |
 
 ## Monitors and transitions

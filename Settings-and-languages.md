@@ -12,8 +12,8 @@ Click **Settings** in the top bar. The window has eleven tabs on the left.
 | **Recording** | The folder and the two recorders. See [[Outputs]] |
 | **Streaming** | Up to five destinations. See [[Outputs]] |
 | **Audio** | Devices for Master, headphones and buses A to G, and **Fade to black also mutes the audio**. See [[Audio]] |
-| **Shortcuts** | Your own key bindings. See [[Remote control|Remote-control]] |
-| **Scripts** | Scripts. See [[Remote control|Remote-control]] |
+| **Shortcuts** | Your own key bindings. See [Remote control](Remote-control) |
+| **Scripts** | Scripts. See [Remote control](Remote-control) |
 | **Data** | CSV or text files linked to titles. See [[Titles]] |
 | **Web control** | The ports, **Reachable from the local network**, **Password** |
 | **About** | A short description, the reminder that FFmpeg is installed separately, and the NDI trademark notice |

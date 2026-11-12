@@ -11,7 +11,7 @@ Most problems show up as a short message on the card of an input, or on the stat
 | "No camera found" / "No microphone found" | The system lists none. Check that no other program holds the device, then open the **Add input** menu again |
 | "Chrome, Chromium or Edge is needed for web pages" | Install Microsoft Edge or Google Chrome |
 | "Web page not answering, reopening…", "Web page crashed, reopening…" | The browser behind a web input stopped. LiveCraft reopens it |
-| "Neither PowerPoint nor LibreOffice is installed" | Install one. See [[Slides and DVD|Slides-and-DVD]] |
+| "Neither PowerPoint nor LibreOffice is installed" | Install one. See [Slides and DVD](Slides-and-DVD) |
 | "NDI runtime not found..." / "OMT library not found..." | See [[Installing]] |
 | "First enter a streaming address in Settings" | Settings, **Streaming**: tick a destination, fill in **Server** and **Key** |
 | "No recorder enabled" | Settings, **Recording**: tick a recorder |

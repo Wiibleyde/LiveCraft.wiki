@@ -13,27 +13,27 @@ LiveCraft is Windows first. Released builds are for Windows. Linux and macOS run
 | I want to... | Read |
 | --- | --- |
 | Install LiveCraft | [[Installing]] |
-| Run a first show from an empty desk | [[Getting started|Getting-started]] |
-| Know what each part of the screen does | [[The desk|The-desk]] |
+| Run a first show from an empty desk | [Getting started](Getting-started) |
+| Know what each part of the screen does | [The desk](The-desk) |
 
 ## The manual
 
 | Page | What is in it |
 | --- | --- |
 | [[Inputs]] | Every kind of input, and how to add it |
-| [[Switching and layers|Switching-and-layers]] | Transitions, overlays, scenes, keys and colour |
+| [Switching and layers](Switching-and-layers) | Transitions, overlays, scenes, keys and colour |
 | [[Outputs]] | Recording, streaming, SRT, NDI, OMT, extra screens |
 | [[Audio]] | Mixer, buses, Master, plug-ins |
-| [[Video calls|Video-calls]] | A remote guest in your show |
+| [Video calls](Video-calls) | A remote guest in your show |
 | [[Titles]] | Lower thirds, tickers, countdowns, custom titles, data sources |
 | [[Replay]] | Instant replay |
-| [[Virtual sets|Virtual-sets]] | Presenters in a decor, with a moving camera |
-| [[Slides and DVD|Slides-and-DVD]] | PowerPoint presentations and DVDs |
-| [[Remote control|Remote-control]] | Web controller, HTTP and TCP, shortcuts, functions, scripts |
-| [[Opening vMix projects|Opening-vMix-projects]] | What comes across from a `.vmix` file and what does not |
-| [[Settings and languages|Settings-and-languages]] | Every tab of Settings, and the interface language |
-| [[Troubleshooting and FAQ|Troubleshooting]] | When something does not work |
-| [[Linux and macOS|Linux-and-macOS]] | Running from source |
+| [Virtual sets](Virtual-sets) | Presenters in a decor, with a moving camera |
+| [Slides and DVD](Slides-and-DVD) | PowerPoint presentations and DVDs |
+| [Remote control](Remote-control) | Web controller, HTTP and TCP, shortcuts, functions, scripts |
+| [Opening vMix projects](Opening-vMix-projects) | What comes across from a `.vmix` file and what does not |
+| [Settings and languages](Settings-and-languages) | Every tab of Settings, and the interface language |
+| [Troubleshooting and FAQ](Troubleshooting) | When something does not work |
+| [Linux and macOS](Linux-and-macOS) | Running from source |
 
 ## Good to know before you start
 

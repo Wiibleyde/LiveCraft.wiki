@@ -14,20 +14,20 @@ Each input is a card. Double-click a card, or click its gear, to open its settin
 | **Network stream (SRT, RTMP, RTSP, TS)** | A stream from an address |
 | **NDI**, **OMT** | A source found on the network, or one typed by name |
 | **Web page** | A web page, drawn by a browser |
-| **Video call** | A remote guest in a browser. See [[Video calls|Video-calls]] |
+| **Video call** | A remote guest in a browser. See [Video calls](Video-calls) |
 | **Screen capture** | Your screen |
-| **DVD** | A drive, a `VIDEO_TS` folder or an `.iso`. See [[Slides and DVD|Slides-and-DVD]] |
+| **DVD** | A drive, a `VIDEO_TS` folder or an `.iso`. See [Slides and DVD](Slides-and-DVD) |
 | **Image…** | A picture (png, jpg, jpeg, webp, bmp) |
 | **Photos (folder)…** | A folder of pictures shown as a slide show |
-| **PowerPoint presentation…** | A presentation. See [[Slides and DVD|Slides-and-DVD]] |
+| **PowerPoint presentation…** | A presentation. See [Slides and DVD](Slides-and-DVD) |
 | **Image sequence…** | Numbered pictures played as a video |
 | **Audio input** | A microphone, or **System audio** |
 | **Audio file…** | mp3, wav, m4a, flac, ogg or aac |
 | **Title** | **Lower third**, **Centred**, **Ticker**, **Countdown** or **Custom…**. See [[Titles]] |
-| **Scene (layers)** | An input made of other inputs. See [[Switching and layers|Switching-and-layers]] |
+| **Scene (layers)** | An input made of other inputs. See [Switching and layers](Switching-and-layers) |
 | **Mix (second mixer)** | A small second mixer you can use as an input |
 | **Telestrator** | A drawing layer you draw on while live. See [[Titles]] |
-| **Virtual set** | See [[Virtual sets|Virtual-sets]] |
+| **Virtual set** | See [Virtual sets](Virtual-sets) |
 | **Colour and bars** | **Colour**, **Colour bars**, **Animated bars**, **Clock**, **Test tone** |
 
 A new input is added to the tab (category) you are looking at, if you are on one.
@@ -119,7 +119,7 @@ On the **General** tab of any input:
 | **Collapse** | Folds the card to a narrow strip |
 | **Mirror** | Flips the picture |
 | **Click on thumbnail** | What a click on the card does. The default is **Preview**. It can be **Put on air**, **Cut**, or toggle one of the **Overlay** channels |
-| **GO button** | What **GO** on the card does: **Put on air** (quick play), **Transition 1** to **Transition 4**, or **Function**, which runs any [[function|Remote-control]] with a value |
+| **GO button** | What **GO** on the card does: **Put on air** (quick play), **Transition 1** to **Transition 4**, or **Function**, which runs any [function](Remote-control) with a value |
 
 The **Triggers** tab runs [[functions|Remote-control]] automatically, in order, when something happens to this input: **Goes on air**, **Leaves air**, **Overlay on**, **Overlay off**, **Playback finished**, **Countdown finished**, **Countdown: time elapsed**, **Countdown: time remaining**, **Playback: time elapsed**, **Playback: time remaining**. Each trigger has a function, an input, a value, and a delay in milliseconds.
 
