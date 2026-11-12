@@ -1,0 +1,1 @@
+[Report a problem](https://github.com/Wiibleyde/LiveCraft/issues) · [Ask or share in Discussions](https://github.com/Wiibleyde/LiveCraft/discussions) · [Releases](https://github.com/Wiibleyde/LiveCraft/releases) · LiveCraft is not affiliated with vMix.
