@@ -9,6 +9,8 @@ This page lists what changed since [0.1.0-alpha.1](https://github.com/Wiibleyde/
 - **Editing recording profiles.** **MOV ProRes 422 HQ**, **MXF DNxHR HQ** and **AVI MagicYUV (lossless)**, for pictures that are easy to cut. See [Outputs](Outputs#editing-profiles).
 - **Update check.** LiveCraft tells you when a newer version is out, once a day at most, and you can turn it off. Nothing is downloaded. See [Settings and languages](Settings-and-languages#about-version-updates-and-ffmpeg).
 
+- **One window.** Opening a `.livecraft` file while LiveCraft runs hands it to the open window. See [Settings and languages](Settings-and-languages#one-window-at-a-time).
+
 ## Better
 
 - **Finding FFmpeg.** LiveCraft now looks in the `LIVECRAFT_FFMPEG` variable, then beside `livecraft.exe`, then on your `PATH`. Settings, **About** shows which FFmpeg is used, its version, SRT support and which hardware encoders really work, with **Check again**. See [Installing](Installing).

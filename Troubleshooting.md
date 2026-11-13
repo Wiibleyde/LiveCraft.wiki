@@ -53,6 +53,7 @@ LiveCraft does not write a log file. What it knows goes to the status line, the 
 
 LiveCraft saves the desk every 30 seconds and when it closes. After a crash, start it again and your desk is back, up to the last save.
 
+- If LiveCraft is already open, a project you double-click opens in that window. If that window does not answer, the new one runs without saving the session and shows **Session not saved**. See [[Settings and languages|Settings-and-languages]].
 - When you open a project from the command line or by double-clicking, the previous desk is copied to `session.prev.json` and LiveCraft says "The previous desk is kept in session.prev.json".
 - If `session.json` cannot be read, LiveCraft renames it to `session.illisible.json` (it is not deleted) and starts with an empty desk.
 - An older `%APPDATA%\Regie\session.json`, from when the program had another name, is read if there is no `LiveCraft` session yet.

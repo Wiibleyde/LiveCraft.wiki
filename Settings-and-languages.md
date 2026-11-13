@@ -66,10 +66,18 @@ To add another language, see [CONTRIBUTING](https://github.com/Wiibleyde/LiveCra
 
 Stream keys, the remote-control password and similar secrets are sealed with your Windows account in the session file. A copy of the file on another account cannot read them. If sealing fails, LiveCraft says "Keys and passwords could not be protected: they are not saved and must be typed again at the next start". Project files never contain keys or passphrases.
 
+## One window at a time
+
+If LiveCraft is already open and you start it again, for example by double-clicking a `.livecraft` file or with `livecraft --project show.livecraft`, the new start hands the project to the window that is already open and ends. That window comes to the front and opens the project as if you had dropped it on the window: at once if the desk is empty, after asking if it is not, and never while the padlock is on. Starting LiveCraft with no project just brings the open window to the front. A relative path is made absolute first.
+
+This uses a private channel for your Windows account. It opens no network port, so no firewall prompt appears.
+
+If the open window does not answer (it is frozen or very busy), the new start waits up to about a minute, then runs on its own. To keep the first window's session safe, it does not save the session: the status line shows **Session not saved**, and LiveCraft says "LiveCraft is already open but not answering: to keep its session safe, this window does not save over it." Save your project with **Save as**. When the other window closes, this one saves the session again, and keeps the other's last session beside it in a `session.<time>.json` file.
+
 ## Command line
 
 ```text
-livecraft --project show.vmix             open a project, .vmix or .livecraft
+livecraft --project show.vmix             open a project, .vmix or .livecraft (in the open window, if there is one)
 livecraft --import-report show.vmix       say what a .vmix keeps, without opening it
 livecraft --screenshot out.png            start, save a picture of the window, quit
 livecraft --lang en                       start in English (or fr), and keep that choice
