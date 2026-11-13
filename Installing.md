@@ -31,7 +31,15 @@ To install it, use either way:
 
 Then start LiveCraft again.
 
-**Where LiveCraft looks for FFmpeg.** It starts `ffmpeg` by name, so Windows looks in the folder of `livecraft.exe` first, then in your `PATH`. There is no setting to point it at another folder.
+**Where LiveCraft looks for FFmpeg.** It looks once, at start, in this order:
+
+1. The `LIVECRAFT_FFMPEG` environment variable. Give it the full path of `ffmpeg.exe`, or of the folder that holds it.
+2. The folder of `livecraft.exe`.
+3. Your `PATH`.
+
+The first one it finds is used. If `LIVECRAFT_FFMPEG` is set but does not name a usable FFmpeg, LiveCraft does not go on to the other places: it says so, so that a wrong setting is never hidden. `ffprobe` is taken from beside the FFmpeg that was found. The installer's FFmpeg page reads the same variable. After any change, restart LiveCraft.
+
+To see which FFmpeg LiveCraft uses and what it can do, open Settings, **About**. See [[Settings and languages|Settings-and-languages]].
 
 Some features need more from FFmpeg:
 

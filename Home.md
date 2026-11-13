@@ -4,7 +4,7 @@ LiveCraft is a free, open-source live video production desk. You cut and fade be
 
 ![The LiveCraft desk: preview on the left, program on the right, input cards and the audio mixer below](images/desk.png)
 
-> **This is an early alpha (v0.1.0-alpha.1).** It is not ready for a show that matters. It has run on one Windows machine and on Linux under WSL. It has **not** been tried with physical cameras, capture cards, PTZ heads or a live streaming platform. The most useful thing you can do is try it with your own gear and tell us what happens. See [[Troubleshooting and FAQ|Troubleshooting]] for what to put in a report.
+> **This is an early alpha (v0.1.0-alpha.2).** It is not ready for a show that matters. It has run on one Windows machine and on Linux under WSL. It has **not** been tried with physical cameras, capture cards, PTZ heads or a live streaming platform. The most useful thing you can do is try it with your own gear and tell us what happens. See [[Troubleshooting and FAQ|Troubleshooting]] for what to put in a report.
 
 LiveCraft is Windows first. Released builds are for Windows. Linux and macOS run from source as an experiment, see [[Linux and macOS|Linux-and-macOS]].
 
@@ -15,6 +15,7 @@ LiveCraft is Windows first. Released builds are for Windows. Linux and macOS run
 | Install LiveCraft | [[Installing]] |
 | Run a first show from an empty desk | [Getting started](Getting-started) |
 | Know what each part of the screen does | [The desk](The-desk) |
+| See what changed in this release | [What's new](Whats-new) |
 
 ## The manual
 

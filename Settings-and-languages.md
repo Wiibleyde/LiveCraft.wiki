@@ -16,9 +16,23 @@ Click **Settings** in the top bar. The window has eleven tabs on the left.
 | **Scripts** | Scripts. See [Remote control](Remote-control) |
 | **Data** | CSV or text files linked to titles. See [[Titles]] |
 | **Web control** | The ports, **Reachable from the local network**, **Password** |
-| **About** | A short description, the reminder that FFmpeg is installed separately, and the NDI trademark notice |
+| **About** | The version, **Updates** (see below), which FFmpeg is used and what it can do, and the NDI trademark notice |
 
 A new project starts at 1080p, 30 fps. Sizes in a project are saved as fractions of the picture, so a project survives a change of format.
+
+## About: version, updates and FFmpeg
+
+The **About** tab shows the version you run, then two sections.
+
+**Updates.** LiveCraft can tell you when a newer version is out. It never downloads or installs anything.
+
+- A few seconds after start, and at most once a day, LiveCraft sends one request to GitHub's public API for the list of releases. It carries only the program's name and version (`LiveCraft/<version>`), nothing about your projects. GitHub sees your IP address, as with any web page.
+- If a newer version exists, a blue link "LiveCraft <version> is available" appears at the right of the status line. Click it to open that version's page in your browser. The cross beside it hides the notice for that version. A newer one shows again.
+- A test version (such as an alpha) looks at test and stable releases. A stable version only looks at stable releases.
+- Under **Updates**, a line says when the last check ran and what it found. **Check now** asks at once. A failed check says "The check failed: ..." here only, never on the desk.
+- To turn it off, untick **Check for updates at start**. Then LiveCraft sends nothing.
+
+**FFmpeg.** The tab shows "Found: <path>" and how it was found (variable `LIVECRAFT_FFMPEG`, beside LiveCraft, or on the PATH), the version, whether it can do SRT, and the hardware encoders. Each hardware encoder (NVIDIA, Intel, AMD) is really tried on a small picture and shown as "works" or "failed". A failure does not remove the encoder from the list: a busy card or a session limit can cause it. Click **Check again** to try once more. If FFmpeg is missing, or lacks SRT while an SRT input or output is set up, the tab says what to do. See [[Installing]].
 
 ## Picture composition: graphics card or processor
 

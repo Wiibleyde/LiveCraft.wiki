@@ -6,7 +6,7 @@ Most problems show up as a short message on the card of an input, or on the stat
 
 | Message | Cause and fix |
 | --- | --- |
-| "ffmpeg not found: install it for this source" (or "...for this output") | FFmpeg is missing. See [[Installing]]. Put `ffmpeg.exe` on your `PATH` or beside `livecraft.exe`, then restart LiveCraft |
+| "ffmpeg not found: install it for this source" (or "...for this output") | FFmpeg is missing. See [[Installing]]. Put `ffmpeg.exe` on your `PATH` or beside `livecraft.exe`, or name it in `LIVECRAFT_FFMPEG`, then restart LiveCraft |
 | "Source lost, retrying…", "Microphone lost, retrying…", "System audio lost, retrying…" | The device or stream went away. LiveCraft tries again by itself |
 | "No camera found" / "No microphone found" | The system lists none. Check that no other program holds the device, then open the **Add input** menu again |
 | "Chrome, Chromium or Edge is needed for web pages" | Install Microsoft Edge or Google Chrome |
@@ -22,7 +22,15 @@ Most problems show up as a short message on the card of an input, or on the stat
 
 ## FFmpeg is not found
 
-LiveCraft starts `ffmpeg` by name, so it looks in the folder of `livecraft.exe` first, then on your `PATH`. After `winget install Gyan.FFmpeg`, close and reopen LiveCraft so that it sees the new `PATH`. To check, open a new terminal and run `ffmpeg -version`.
+LiveCraft looks for FFmpeg in the file or folder named by the `LIVECRAFT_FFMPEG` variable, then in the folder of `livecraft.exe`, then on your `PATH`. Settings, **About** shows which one it found. If it says the variable does not name a usable ffmpeg, give the full path of `ffmpeg.exe` or of its folder, or remove the variable. After `winget install Gyan.FFmpeg`, close and reopen LiveCraft so that it sees the new `PATH`. To check, open a new terminal and run `ffmpeg -version`.
+
+## SRT does not work
+
+If an SRT input or output is set up and your FFmpeg cannot do SRT, Settings, **About** says so. An older FFmpeg may come first on your `PATH`. Install a recent one, or point `LIVECRAFT_FFMPEG` at it, then restart LiveCraft.
+
+## A recording fails at once with "needs the ... encoder"
+
+You chose an editing profile (ProRes, DNxHR or MagicYUV) and your FFmpeg lacks its encoder. Install a full FFmpeg, or choose another **Profile**. See [[Outputs]].
 
 ## The picture falls back to the processor
 

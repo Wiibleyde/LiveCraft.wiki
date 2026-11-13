@@ -28,6 +28,7 @@ Each input is a card. Double-click a card, or click its gear, to open its settin
 | **Mix (second mixer)** | A small second mixer you can use as an input |
 | **Telestrator** | A drawing layer you draw on while live. See [[Titles]] |
 | **Virtual set** | See [Virtual sets](Virtual-sets) |
+| **Video delay** | Shows another input again a little later, with its sound. See [Video delay](#video-delay) |
 | **Colour and bars** | **Colour**, **Colour bars**, **Animated bars**, **Clock**, **Test tone** |
 
 A new input is added to the tab (category) you are looking at, if you are on one.
@@ -107,6 +108,29 @@ See [[Video calls|Video-calls]].
 - **Colour bars** and **Animated bars**: test pictures.
 - **Clock**: a clock picture.
 - **Test tone**: a tone, for checking levels. Added muted.
+
+## Video delay
+
+**Add input**, **Video delay** shows another input a chosen time later, with its sound. Use it to line up a source that arrives late, to make a delayed return, or to show a moment again without setting up a [[replay|Replay]].
+
+In its settings:
+
+- **Delayed input**: pick the input to delay from the list (**Delay source**).
+- **Delay**: the time, in milliseconds, from 0 to 10 seconds. The slider applies its value when you let go, so dragging it on air does not stutter.
+- The window also tells you the longest time this delay may take, and how much memory all video delays keep together.
+
+What to know:
+
+- **Memory limits the delay.** LiveCraft keeps the pictures in memory, and all video delays share 3 GB. A moving source at 1080p30 can be delayed 10 s, at 1080p60 about 6.4 s and at 4K30 about 3.2 s. A delay gets what the others leave, so a longer delay or a bigger format can shorten the ones after it.
+- **The sound is the delayed input's own**, after its settings and before its fader. A camera's microphone is an input of its own: give it a delay too.
+- The delay has its own fader, buses and follow. It plays its source's sound whether the source is muted or not.
+- It shows the finished picture of the source, with layers, colour and keys, so a delayed scene works. A delay of a delay adds up.
+- **A delay can never show itself**, directly or through a layer, a key fill, a Mix, a virtual set or another delay. LiveCraft refuses such a change and says which delay, and the lists leave those inputs out.
+- Changing the time or the source restarts nothing. A longer delay holds the picture and plays silence until it fills. A shorter one jumps ahead.
+- If the source is closed, the delay plays out what it holds, then shows black. **Undo** points it back at its source.
+- Opening another project clears what every delay kept.
+
+[[Functions|Remote-control]] `SetVideoDelay` (`Value` is the time in milliseconds) and `SetVideoDelaySource` (`Value` is the input's number, name or key, empty for none) set them from a shortcut, a script, the web controller or the API. In the XML state the input has the type `VideoDelay`.
 
 ## Making inputs behave
 

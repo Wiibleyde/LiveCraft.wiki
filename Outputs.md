@@ -14,6 +14,7 @@ LiveCraft has two recorders. Tick the second one to write two files at once, for
 
 | Setting | Choices |
 | --- | --- |
+| **Profile** | **Standard (container and codec of your choice)**, or an editing profile: see below |
 | Container | `mp4`, `mkv`, `mov`, `ts` |
 | Codec | The list your FFmpeg offers: see below |
 | **Video (kb/s)** | 1000 to 100000. Recorder 1 starts at 25000, recorder 2 at 6000 |
@@ -23,7 +24,7 @@ LiveCraft has two recorders. Tick the second one to write two files at once, for
 
 The folder is set with **Folder…** at the top of that tab. It starts as `Videos\LiveCraft` in your user folder. Files are named `livecraft-<date>-<time>-<milliseconds>-<recorder number>.<container>`.
 
-When you stop, LiveCraft waits for the file to be finished. Closing LiveCraft while recording also finishes the files first.
+When you stop, LiveCraft waits for the file to be finished: it ends on the first picture after the stop, with the picture and the sound up to that point, so both end together. This takes a moment, at most one second. Closing LiveCraft while recording also finishes the files first. Streams, SRT and NDI/OMT outputs stop at once.
 
 > The `StartRecording` and `StartStopRecording` [[functions|Remote-control]] always write to `Videos\LiveCraft`, even if you picked another folder with **Folder…**.
 
@@ -37,6 +38,23 @@ LiveCraft always offers **H.264 CPU**. It adds the others only if your FFmpeg ha
 - **H.264 AMD**, **HEVC AMD**
 
 The list is read from FFmpeg when LiveCraft starts. If a codec is missing from the list, your FFmpeg build does not include it.
+
+### Editing profiles
+
+Each recorder has a **Profile**. With **Standard (container and codec of your choice)**, you pick the container, codec and bit rates as above. With an editing profile, those settings are hidden: the profile decides them, to give pictures that are easy to cut in an editor.
+
+| Profile | File | Picture | Sound |
+| --- | --- | --- | --- |
+| **MOV ProRes 422 HQ** | `.mov` | 10 bit ProRes 422 HQ. Large files | 24 bit PCM |
+| **MXF DNxHR HQ** | `.mxf` | 8 bit DNxHR HQ | 24 bit PCM |
+| **AVI MagicYUV (lossless)** | `.avi` | Lossless MagicYUV. Very large files | 16 bit PCM |
+
+Good to know:
+
+- These need an FFmpeg with the `prores_ks`, `dnxhd` or `magicyuv` encoder. If yours lacks it, the settings warn "This ffmpeg cannot encode with <encoder>: recording will fail", and starting the recording fails at once with a clear message. Install a full FFmpeg, or choose another profile.
+- There is no bit rate to set.
+- MXF and AVI files are not fragmented. If a recording is cut off abruptly (LiveCraft killed, power lost), the file cannot be played. Always stop the recording normally.
+- Multi-record keeps its own codec.
 
 ## Stream
 

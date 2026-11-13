@@ -4,6 +4,7 @@
 - [[Installing]]
 - [[Getting started|Getting-started]]
 - [[The desk|The-desk]]
+- [[What's new|Whats-new]]
 
 **Manual**
 - [[Inputs]]

@@ -57,7 +57,18 @@ A title can read its text from a CSV or text file, for example scores or names.
 
 ## Production clocks
 
-Two small clocks sit under the T-bar. Turn them on or off in Settings, **Options**, **Production clocks**. Double-click them to configure each one. The types are **Time**, **Event**, **Recording**, **Streaming** and **Time left** (what remains of the video in program). You can invert the colours, show minutes, seconds or tenths, use a 12-hour display, and set an hour offset. An **Event** clock takes a **Start** and **End** time. The clocks do not pause or reset.
+Two small clocks sit under the T-bar. Turn them on or off in Settings, **Options**, **Production clocks**. Double-click them to configure each one. The types are **Time**, **Event**, **Recording**, **Streaming**, **Time left** (what remains of the video in program) and **Show**. You can invert the colours, show minutes, seconds or tenths, use a 12-hour display, and set an hour offset. An **Event** clock takes a **Start** and **End** time. The other types do not pause or reset.
+
+### The show clock
+
+A **Show** clock counts the time of your show. In its settings it has two buttons:
+
+- **Start**, which becomes **Pause** while it runs. Press it again to carry on from where it stopped.
+- **Reset**, which sets it back to zero and stops it.
+
+You can also drive it with four [[functions|Remote-control]], from a shortcut, the web controller, the HTTP API or a script: `StartShowClock`, `PauseShowClock`, `StartPauseShowClock` and `ResetShowClock`. They take no value. All clocks of the **Show** type share one count.
+
+The show clock is not saved with the project or the session. It starts at zero each time LiveCraft starts, so it never shows a stale time at the next show.
 
 ## Telestrator
 

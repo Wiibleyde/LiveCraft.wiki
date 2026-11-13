@@ -92,7 +92,9 @@ Names are the ones the buttons, shortcuts, triggers and scripts share.
 
 **Titles and countdowns**: `SetText`, `StartCountdown`, `PauseCountdown`, `StopCountdown`, `SetCountdown`, `SetInputName`.
 
-**Picture**: `SetZoom`, `SetPanX`, `SetPanY`, `SetAlpha` (0 to 255), `MirrorOn`, `MirrorOff`, `LayerOn`, `LayerOff`, `LayerOnOff` (`Value` is the layer number), `VirtualSet`, `RemoveInput`.
+**Show clock**: `StartShowClock`, `PauseShowClock`, `StartPauseShowClock`, `ResetShowClock`. See [[Titles]].
+
+**Picture**: `SetZoom`, `SetPanX`, `SetPanY`, `SetAlpha` (0 to 255), `MirrorOn`, `MirrorOff`, `LayerOn`, `LayerOff`, `LayerOnOff` (`Value` is the layer number), `VirtualSet`, `RemoveInput`, `SetVideoDelay` (`Value` is milliseconds), `SetVideoDelaySource` (`Value` is an input number, name or key; empty for none). See [[Inputs]].
 
 **Audio**: `Audio`, `AudioOn`, `AudioOff`, `AudioAuto`, `AudioAutoOn`, `AudioAutoOff`, `AudioBus`, `AudioBusOn`, `AudioBusOff` (`Value` is `M` or `A` to `G`), `SetVolume`, `SetGain`, `SetBalance`, `SetMasterVolume`, `MasterAudio`, `MasterAudioOn`, `MasterAudioOff`, `Solo`, `SoloOn`, `SoloOff`, `SoloAllOff`.
 
